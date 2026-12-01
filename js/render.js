@@ -451,11 +451,11 @@
     var dateText = u.dateLabel || fmtDate(u.date);
     var schedHtml = (u.schedule && u.schedule.length)
       ? '<div class="upd-sched">' + u.schedule.map(function (sc) {
-        return '<div class="upd-sched__i upd-sched__i--' + esc(sc.color || "sky") + '"><b>' + esc(sc.group) + '</b><span>' + icon("calendar") + ' ' + esc(sc.date) + '</span><small>' + icon("clock") + ' ' + esc(sc.time) + '</small></div>';
+        return '<div class="upd-sched__i upd-sched__i--' + esc(sc.color || "sky") + '"><b>' + esc(sc.group) + '</b><span>' + icon(sc.icon1 || "calendar") + ' ' + esc(sc.date) + '</span><small>' + icon(sc.icon2 || "clock") + ' ' + esc(sc.time) + '</small></div>';
       }).join("") + '</div>'
       : "";
-    return '<article class="upd' + (big ? " upd--big" : "") + (u.fit === "contain" ? " upd--poster" : "") + '" style="--i:' + i + '" data-cat="' + esc(slug(u.category)) + '" data-gallery="' + esc(JSON.stringify(gal)) + '" data-title="' + esc(u.title) + '">' +
-      '<button type="button" class="upd__img" aria-label="View photos: ' + esc(u.title) + '">' + img(c, { src: u.cover, alt: u.title }, { thumb: 1, sizes: big ? "(max-width:900px) 90vw, 560px" : "(max-width:700px) 90vw, 380px" }) +
+    return '<article class="upd' + (big ? " upd--big" : "") + (u.fit === "contain" ? " upd--poster" : "") + (u.spotlight ? " upd--spotlight" : "") + '" style="--i:' + i + '" data-cat="' + esc(slug(u.category)) + '" data-gallery="' + esc(JSON.stringify(gal)) + '" data-title="' + esc(u.title) + '">' +
+      '<button type="button" class="upd__img" aria-label="View photos: ' + esc(u.title) + '">' + img(c, { src: u.cover, alt: u.title }, { thumb: 1, sizes: (big || u.spotlight) ? "(max-width:900px) 90vw, 560px" : "(max-width:700px) 90vw, 380px" }) +
       (count ? '<span class="upd__count">+' + count + " photos</span>" : (u.fit === "contain" ? '<span class="upd__count">Tap to enlarge</span>' : "")) + "</button>" +
       '<div class="upd__body"><p class="upd__meta"><span class="tag">' + esc(u.category) + '</span><time class="upd__date" datetime="' + esc(u.date) + '">' + icon("calendar") + " " + esc(dateText) + "</time></p>" +
       "<h3>" + esc(u.title) + "</h3><p>" + esc(u.description) + "</p>" + schedHtml + "</div></article>";
@@ -597,9 +597,9 @@
     updates: function (c) {
       var u = c.d.homepage.updates, list = sortedUpdates(c).slice(0, Math.max(3, Math.min(6, u.count || 4)));
       if (!list.length) return "";
-      var firstIsPoster = list[0] && list[0].fit === "contain";
+      var firstIsSpotlight = list[0] && (list[0].spotlight || list[0].fit === "contain");
       return wave("yellow", false) + '<section class="sec sec--upd" id="latest-updates"><div class="container">' + head(c, u.eyebrow, u.title, u.text) +
-        '<div class="upd-grid">' + list.map(function (x, i) { return updateCard(c, x, i, i === 0 && !firstIsPoster); }).join("") + "</div>" +
+        '<div class="upd-grid">' + list.map(function (x, i) { return updateCard(c, x, i, i === 0 && !firstIsSpotlight); }).join("") + "</div>" +
         '<p class="center reveal"><a class="btn btn--primary" href="' + p(c, "updates.html") + '"><span>All announcements</span>' + icon("arrow") + "</a></p></div></section>" + wave("yellow", true);
     },
     reels: function (c) {

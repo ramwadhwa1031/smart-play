@@ -8,23 +8,58 @@
   ],
   "items": [
     {
+      "id": "health-checkup-camp-2026",
+      "title": "Free Health Check-up Camp & PTM",
+      "category": "Events",
+      "date": "2026-12-05",
+      "dateLabel": "5th December 2026 · 9:00 AM – 12:00 Noon",
+      "eventDate": "2026-12-05",
+      "description": "Every child deserves the best care! Join us at Smart Start The Premium School (Pkt 27, Rohini Sec 24) for a Free Health Check-up Camp & Parent–Teacher Meeting.",
+      "schedule": [
+        {
+          "group": "Free Health Screenings",
+          "icon1": "check",
+          "date": "Eye, Dental, BP & Blood Sugar",
+          "icon2": "clock",
+          "time": "9:00 AM – 12:00 Noon",
+          "color": "sky"
+        },
+        {
+          "group": "Dermatologist Consultation",
+          "icon1": "star",
+          "date": "Dr. Hitesh Aggarwal (Skin)",
+          "icon2": "clock",
+          "time": "9:00 AM – 10:00 AM Only",
+          "color": "yellow"
+        },
+        {
+          "group": "PTM · 3rd Floor",
+          "icon1": "pin",
+          "date": "Meet Your Child's Teacher",
+          "icon2": "clock",
+          "time": "10:00 AM – 12:00 Noon",
+          "color": "magenta"
+        }
+      ],
+      "cover": "assets/images/health-checkup-camp-2026.webp",
+      "fit": "contain",
+      "spotlight": true,
+      "images": [],
+      "published": true,
+      "order": 1
+    },
+    {
       "id": "show-and-shine-2026",
       "title": "Show & Shine: A Celebration of Little Talents!",
       "category": "Events",
       "date": "2026-11-20",
-      "dateLabel": "20 – 28 Nov 2026 · 10 AM – 12 PM",
-      "eventDate": "2026-11-20",
-      "description": "A joyful stage celebration of our little stars at Smart Start The Premium School! We look forward to your warm presence on your child's batch day:",
-      "schedule": [
-        { "group": "Sparkle", "date": "20 Nov (Fri)", "time": "10:00 AM – 12:00 PM", "color": "sky" },
-        { "group": "Sunshine", "date": "21 Nov (Sat)", "time": "10:00 AM – 12:00 PM", "color": "yellow" },
-        { "group": "Rainbow", "date": "28 Nov (Sat)", "time": "10:00 AM – 12:00 PM", "color": "magenta" }
-      ],
+      "dateLabel": "20 – 28 Nov 2026",
+      "description": "A joyful stage celebration of our little stars across Sparkle, Sunshine and Rainbow batches at Smart Start The Premium School!",
       "cover": "assets/images/show-and-shine-2026.webp",
       "fit": "contain",
       "images": [],
       "published": true,
-      "order": 1
+      "order": 2
     },
     {
       "id": "janmashtami-2026",
@@ -41,7 +76,7 @@
         "assets/images/janmashtami-tableau.webp"
       ],
       "published": true,
-      "order": 2
+      "order": 3
     },
     {
       "id": "raksha-bandhan-2026",
@@ -54,7 +89,7 @@
         "assets/images/raksha-bandhan-pair.webp"
       ],
       "published": true,
-      "order": 3
+      "order": 4
     },
     {
       "id": "independence-day-2026",
@@ -70,7 +105,7 @@
         "assets/images/independence-worksheet.webp"
       ],
       "published": true,
-      "order": 4
+      "order": 5
     },
     {
       "id": "hariyali-teej-2026",
@@ -83,7 +118,7 @@
         "assets/images/mehndi-corner.webp"
       ],
       "published": true,
-      "order": 5
+      "order": 6
     },
     {
       "id": "summer-camp-2026",
@@ -97,7 +132,7 @@
         "assets/images/outdoor-hoop-game.webp"
       ],
       "published": true,
-      "order": 6
+      "order": 7
     },
     {
       "id": "fashion-show-2026",
@@ -110,7 +145,7 @@
         "assets/images/fashion-show-walk.webp"
       ],
       "published": true,
-      "order": 7
+      "order": 8
     },
     {
       "id": "graduation-2026",
@@ -123,7 +158,7 @@
         "assets/images/graduation-with-family.webp"
       ],
       "published": true,
-      "order": 8
+      "order": 9
     },
     {
       "id": "annual-day-2026",
@@ -142,7 +177,7 @@
         "assets/images/annual-day-audience.webp"
       ],
       "published": true,
-      "order": 9
+      "order": 10
     },
     {
       "id": "lohri-2026",
@@ -153,7 +188,7 @@
       "cover": "assets/images/lohri-celebration.webp",
       "images": [],
       "published": true,
-      "order": 10
+      "order": 11
     },
     {
       "id": "halloween-2025",
@@ -164,7 +199,7 @@
       "cover": "assets/images/halloween-entrance.webp",
       "images": [],
       "published": true,
-      "order": 11
+      "order": 12
     }
   ]
 }

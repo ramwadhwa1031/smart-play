@@ -1011,6 +1011,17 @@
       "category": "events",
       "label": "Show & Shine: A Celebration of Little Talents!",
       "alt": "Smart Start The Premium School Show and Shine poster with dates for Sparkle (20th Nov), Sunshine (21st Nov), and Rainbow (28th Nov) from 10 AM to 12 PM"
+    },
+    {
+      "id": "health-checkup-camp-2026",
+      "path": "assets/images/health-checkup-camp-2026.webp",
+      "thumb": "assets/images/health-checkup-camp-2026-sm.webp",
+      "w": 1000,
+      "h": 1500,
+      "bytes": 253332,
+      "category": "events",
+      "label": "Free Health Check-up Camp & PTM (5th Dec)",
+      "alt": "Smart Start The Premium School Health Check-Up Camp poster on 5th December from 9 AM to 12 Noon featuring Free Eye Check-up, Dental Check-up, BP Check-up, Blood Sugar Test, Dermatologist Dr. Hitesh Aggarwal (9–10 AM), and PTM (10 AM–12 Noon, 3rd Floor)"
     }
   ]
 }
