@@ -353,6 +353,18 @@
     var leftBushSvg = '<svg class="f-bush-l" viewBox="0 0 180 90" aria-hidden="true"><circle cx="22" cy="72" r="34" fill="#64C448"/><circle cx="62" cy="74" r="28" fill="#82D65D"/><circle cx="98" cy="80" r="20" fill="#4BA535"/><circle cx="122" cy="84" r="14" fill="#74CC52"/></svg>';
     var starTrailSvg = '<svg class="f-star-trail" viewBox="0 0 110 130" aria-hidden="true"><path d="M22 18l5 10 11 1.5-8 7.5 2 11-10-5.5-10 5.5 2-11-8-7.5 11-1.5z" fill="#FFC83D"/><path d="M44 34c38 12 58 46 56 90" fill="none" stroke="#B6BCE8" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/></svg>';
 
+    var f = s.footer || {};
+    var creditLabel = f.creditLabel !== undefined ? f.creditLabel : "Designed and developed by";
+    var creditName = f.creditName !== undefined ? f.creditName : "SMS Wala";
+    var creditUrl = f.creditUrl !== undefined ? f.creditUrl : "https://smswala.in";
+    var creditHtml = "";
+    if (creditName) {
+      var creditLink = /^https?:\/\//i.test(creditUrl)
+        ? '<a href="' + esc(creditUrl) + '" target="_blank" rel="noopener">' + esc(creditName) + "</a>"
+        : esc(creditName);
+      creditHtml = '<p class="f-credit">' + (creditLabel ? esc(creditLabel) + " " : "") + creditLink + "</p>";
+    }
+
     return '<div class="footer-wave" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none">' +
       '<path class="fw-back" d="M0 32C180 82 380 86 620 42S1080 -6 1440 46V90H0Z"/>' +
       '<path class="fw-front" d="M0 46C220 92 440 84 720 44S1160 8 1440 54V90H0Z"/></svg></div>' +
@@ -360,7 +372,7 @@
       starTrailSvg +
       '<div class="container footer-grid">' +
       '<div class="f-col f-brand"><a class="brand brand--light" href="' + p(c, "index.html") + '"><img src="' + esc(src(c, s.logo)) + '" alt="' + esc(s.name) + ' logo" width="66" height="66" loading="lazy">' + brandTxt(s) + '</a>' +
-      "<p>" + esc((s.footer || {}).blurb) + '</p><div class="f-motto"><span>' + esc(s.motto) + '</span><svg viewBox="0 0 130 14" aria-hidden="true"><path d="M2 11c24-8 62-9 96-3" fill="none" stroke="#FFC83D" stroke-width="3.2" stroke-linecap="round"/></svg></div><div class="socials">' + so + "</div></div>" +
+      "<p>" + esc(f.blurb) + '</p><div class="f-motto"><span>' + esc(s.motto) + '</span><svg viewBox="0 0 130 14" aria-hidden="true"><path d="M2 11c24-8 62-9 96-3" fill="none" stroke="#FFC83D" stroke-width="3.2" stroke-linecap="round"/></svg></div><div class="socials">' + so + "</div></div>" +
       '<nav class="f-col f-explore" aria-label="Explore"><h2 class="f-h">' + sparkleH + '<span>Explore</span></h2><ul class="f-links">' + links + "</ul></nav>" +
       '<nav class="f-col f-progs" aria-label="Our Programmes"><h2 class="f-h">' + booksH + '<span>Our Programmes</span></h2><ul class="f-proglist">' + progs + "</ul></nav>" +
       '<div class="f-col f-touch"><h2 class="f-h">' + touchH + '<span>Get in Touch</span></h2><ul class="f-contact">' + phones +
@@ -371,7 +383,10 @@
       '<div class="footer-scene" aria-hidden="true">' + leftBushSvg + schoolSvg +
       '<div class="f-gold-wave"><svg viewBox="0 0 1440 36" preserveAspectRatio="none"><path d="M0 24C260 6 540 2 820 18S1220 34 1440 16" fill="none" stroke="#FFC83D" stroke-width="4.5" stroke-linecap="round"/></svg></div></div>' +
       '<div class="container footer-bottom">' +
-      '<p class="f-copy">© <span data-year>' + new Date().getFullYear() + "</span> " + esc((s.footer || {}).copyright) + "</p>" +
+      '<div class="f-legal">' +
+      '<p class="f-copy">© <span data-year>' + new Date().getFullYear() + "</span> " + esc(f.copyright) + "</p>" +
+      creditHtml +
+      "</div>" +
       '<span class="f-div" aria-hidden="true"></span>' +
       '<p class="f-tag"><svg class="f-ray" viewBox="0 0 28 28" aria-hidden="true"><path d="M22 6L12 10M20 14L8 14M22 22L12 18" stroke="#FFD600" stroke-width="2.8" stroke-linecap="round"/></svg>' +
       '<span>' + esc(s.motto || "Play · Prepare · Pride") + '</span>' +

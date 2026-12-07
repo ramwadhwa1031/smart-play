@@ -58,6 +58,9 @@
   .pf-books,.pf-rainbow,.pf-blocks{position:static}
   .pf-plane,.git-plane{display:none}
   .reels-track{grid-auto-columns:calc((100% - 1rem) / 2.35)}
+  .f-div{display:none}
+  .footer-bottom{justify-content:center;text-align:center}
+  .f-legal{align-items:center}
 }
 @media (max-width:700px){
   :root{--header-h:72px}
@@ -129,7 +132,6 @@
   .footer-scene{min-height:115px;margin-top:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
   .f-schoolhouse{position:relative;right:auto;bottom:auto;transform:none;width:240px;margin:0 auto -4px;display:block}
   .f-bush-l{display:none}
-  .f-div{display:none}
   .footer-bottom{flex-direction:column;text-align:center;padding:1.1rem 0 5.5rem;gap:.65rem}
   .page-hero .f2,.page-hero .f3{display:none}
   .letter__paper{border-radius:18px 28px 18px 28px;background-image:none}.letter__paper p{line-height:1.75;margin-bottom:1em;font-size:1.08rem}
