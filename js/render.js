@@ -355,7 +355,7 @@
 
     var f = s.footer || {};
     var creditLabel = f.creditLabel !== undefined ? f.creditLabel : "Designed and developed by";
-    var creditName = f.creditName !== undefined ? f.creditName : "SMS Wala";
+    var creditName = f.creditName !== undefined ? f.creditName : "SMSWALA INDIA";
     var creditUrl = f.creditUrl !== undefined ? f.creditUrl : "https://smswala.in";
     var creditHtml = "";
     if (creditName) {
