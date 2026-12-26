@@ -8,6 +8,46 @@
   ],
   "items": [
     {
+      "id": "early-bird-new-year-discount-2027",
+      "title": "Early Bird New Year Discount – Till 14th Jan",
+      "category": "Admissions",
+      "date": "2026-12-26",
+      "dateLabel": "Offer Valid Till 14th Jan 2027",
+      "description": "Smart Start The Premium School is offering an Early Bird New Year Discount till 14th January with an offer worth Rs. 15,000–20,000/-! Limited seats available — visit our Sector 24, Rohini campus or contact 8587006249 to know more.",
+      "schedule": [
+        {
+          "group": "Offer Worth",
+          "icon1": "star",
+          "date": "Rs. 15,000 – 20,000/-",
+          "icon2": "check",
+          "time": "Early Bird New Year Benefit",
+          "color": "yellow"
+        },
+        {
+          "group": "Valid Till",
+          "icon1": "calendar",
+          "date": "14th January 2027",
+          "icon2": "clock",
+          "time": "Limited Seats Available",
+          "color": "sky"
+        },
+        {
+          "group": "Visit Karo aur Jaano",
+          "icon1": "pin",
+          "date": "Pkt 27, Sec 24, Rohini",
+          "icon2": "phone",
+          "time": "Contact: 8587006249",
+          "color": "magenta"
+        }
+      ],
+      "cover": "assets/images/early-bird-new-year-discount-2027.webp",
+      "fit": "contain",
+      "spotlight": true,
+      "images": [],
+      "published": true,
+      "order": 1
+    },
+    {
       "id": "health-checkup-camp-2026",
       "title": "Free Health Check-up Camp & PTM",
       "category": "Events",
@@ -43,10 +83,9 @@
       ],
       "cover": "assets/images/health-checkup-camp-2026.webp",
       "fit": "contain",
-      "spotlight": true,
       "images": [],
       "published": true,
-      "order": 1
+      "order": 2
     },
     {
       "id": "show-and-shine-2026",
@@ -59,7 +98,7 @@
       "fit": "contain",
       "images": [],
       "published": true,
-      "order": 2
+      "order": 3
     },
     {
       "id": "janmashtami-2026",
@@ -76,7 +115,7 @@
         "assets/images/janmashtami-tableau.webp"
       ],
       "published": true,
-      "order": 3
+      "order": 4
     },
     {
       "id": "raksha-bandhan-2026",
@@ -89,7 +128,7 @@
         "assets/images/raksha-bandhan-pair.webp"
       ],
       "published": true,
-      "order": 4
+      "order": 5
     },
     {
       "id": "independence-day-2026",
@@ -105,7 +144,7 @@
         "assets/images/independence-worksheet.webp"
       ],
       "published": true,
-      "order": 5
+      "order": 6
     },
     {
       "id": "hariyali-teej-2026",
@@ -118,7 +157,7 @@
         "assets/images/mehndi-corner.webp"
       ],
       "published": true,
-      "order": 6
+      "order": 7
     },
     {
       "id": "summer-camp-2026",
@@ -132,7 +171,7 @@
         "assets/images/outdoor-hoop-game.webp"
       ],
       "published": true,
-      "order": 7
+      "order": 8
     },
     {
       "id": "fashion-show-2026",
@@ -145,7 +184,7 @@
         "assets/images/fashion-show-walk.webp"
       ],
       "published": true,
-      "order": 8
+      "order": 9
     },
     {
       "id": "graduation-2026",
@@ -158,7 +197,7 @@
         "assets/images/graduation-with-family.webp"
       ],
       "published": true,
-      "order": 9
+      "order": 10
     },
     {
       "id": "annual-day-2026",
@@ -177,7 +216,7 @@
         "assets/images/annual-day-audience.webp"
       ],
       "published": true,
-      "order": 10
+      "order": 11
     },
     {
       "id": "lohri-2026",
@@ -188,7 +227,7 @@
       "cover": "assets/images/lohri-celebration.webp",
       "images": [],
       "published": true,
-      "order": 11
+      "order": 12
     },
     {
       "id": "halloween-2025",
@@ -199,7 +238,7 @@
       "cover": "assets/images/halloween-entrance.webp",
       "images": [],
       "published": true,
-      "order": 12
+      "order": 13
     }
   ]
 }
