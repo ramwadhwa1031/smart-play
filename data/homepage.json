@@ -253,9 +253,23 @@
     "username": "smart_start_the_premium_school",
     "fullName": "The Smart Pre-School you've been looking for!",
     "followersCount": 403,
-    "postsCount": 770,
-    "lastSyncedAt": "2027-01-01T01:00:17.563Z",
+    "postsCount": 773,
+    "lastSyncedAt": "2027-01-01T11:57:23.176Z",
     "items": [
+      {
+        "shortcode": "DhpLKXtTmW7",
+        "isVideo": true,
+        "takenAt": "2027-01-01T06:37:46.000Z",
+        "url": "https://www.instagram.com/reel/DhpLKXtTmW7/",
+        "embedUrl": "https://www.instagram.com/reel/DhpLKXtTmW7/embed/"
+      },
+      {
+        "shortcode": "DhpHqb7Polj",
+        "isVideo": true,
+        "takenAt": "2027-01-01T06:07:10.000Z",
+        "url": "https://www.instagram.com/reel/DhpHqb7Polj/",
+        "embedUrl": "https://www.instagram.com/reel/DhpHqb7Polj/embed/"
+      },
       {
         "shortcode": "Dhe03yOTjT6",
         "isVideo": true,
@@ -269,20 +283,6 @@
         "takenAt": "2026-12-25T07:16:26.000Z",
         "url": "https://www.instagram.com/reel/DhXOEg-z0Ur/",
         "embedUrl": "https://www.instagram.com/reel/DhXOEg-z0Ur/embed/"
-      },
-      {
-        "shortcode": "DhWzOpxzILX",
-        "isVideo": true,
-        "takenAt": "2026-12-25T03:21:57.000Z",
-        "url": "https://www.instagram.com/reel/DhWzOpxzILX/",
-        "embedUrl": "https://www.instagram.com/reel/DhWzOpxzILX/embed/"
-      },
-      {
-        "shortcode": "DhWzLkuTVkQ",
-        "isVideo": true,
-        "takenAt": "2026-12-25T03:21:33.000Z",
-        "url": "https://www.instagram.com/reel/DhWzLkuTVkQ/",
-        "embedUrl": "https://www.instagram.com/reel/DhWzLkuTVkQ/embed/"
       }
     ]
   },
